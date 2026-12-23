@@ -23,8 +23,7 @@ Each entry says how it was read: *full text*, *section* (the relevant pages), *a
 - Write down every position, who holds it and on what evidence. Don't pick silently.
 - Prefer the more recent and more direct evidence (whole genomes over a few genes, a measured
   wild animal over a record that can't be traced), unless a later source explains why not.
-- Say which position the course will teach and why, marked *pending review* until the user
-  agrees. Where there is no settled answer, the course teaches the disagreement itself.
+- Say which position the course will teach and why. Where there is no settled answer, the course teaches the disagreement itself.
 - Each topic file ends with a **Disagreements** section and an **Open** list (claims still to
   check before they can go on the site).
 
